@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Edit Assignment Post{% endblock %}
+{% block content %}
+<h2>Edit Assignment Post</h2>
+<form method="post">
+    <label>Title: <input name="title" value="{{ assign.title }}"></label><br>
+    <label>Content:</label><br>
+    <textarea name="content" rows="10" cols="80" required>{{ assign.content }}</textarea><br>
+    <button type="submit">Save</button>
+</form>
+<p><a href="{{ url_for('blog_space') }}">Back to Blog Space</a></p>
+{% endblock %}
